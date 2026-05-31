@@ -2,7 +2,7 @@ replicaCount: 2
 
 image:
   repository: workshop-1-http-server
-  tag: dev
+  tag: v2
   pullPolicy: IfNotPresent
 
 service:
