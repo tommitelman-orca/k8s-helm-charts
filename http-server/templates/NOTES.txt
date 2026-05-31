@@ -1,0 +1,2 @@
+kubectl port-forward svc/{{ .Release.Name }}-http-server 8080:{{ .Values.service.port }}
+curl http://localhost:8080

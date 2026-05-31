@@ -1,0 +1,10 @@
+replicaCount: 2
+
+image:
+  repository: workshop-1-http-server
+  tag: dev
+  pullPolicy: IfNotPresent
+
+service:
+  port: 80
+  targetPort: 8080
